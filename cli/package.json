@@ -11,7 +11,8 @@
     "bin/",
     "src/",
     "dist/",
-    "skills/"
+    "skills/",
+    "scripts/"
   ],
   "engines": {
     "node": ">=18.0.0"
@@ -37,6 +38,7 @@
   "homepage": "https://github.com/andrewyng/context-hub#readme",
   "scripts": {
     "prepublish": "node bin/chub build ../content -o dist --base-url https://cdn.aichub.org/v1",
+    "postinstall": "node scripts/postinstall.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage"

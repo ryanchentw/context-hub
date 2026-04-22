@@ -7,3 +7,6 @@ dist/
 coverage/
 .chub/
 *.tgz
+.claude/settings.local.json
+.agents
+skills-lock.json
